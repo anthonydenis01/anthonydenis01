@@ -8,7 +8,7 @@ I work the Import VIP desk at one of the world's largest container carriers, man
 
 | Project | What it does | Try it |
 |---|---|---|
-| **Middle Watch** | On-water exception detection: vessel swaps, added transshipments, transit drift, dwell. Agentic tool-calling + MCP, field-level evidence on every line. 0% false positives against 12,460 planted near-misses (40k containers, seed 7). | [Demo](https://anthonydenis01.github.io/middle-watch-agent/demo.html) · [Code](https://github.com/anthonydenis01/middle-watch-agent) |
+| **Middle Watch** | On-water exception detection: vessel swaps, added transshipments, transit drift, dwell. Agentic tool-calling + MCP, field-level evidence on every line. 0% false positives against 12,460 planted near-misses (40k containers, seed 7). | [Demo](https://themiddlewatch.com) · [Code](https://github.com/anthonydenis01/middle-watch-agent) |
 | **Freight Document Intelligence** | Cited Q&A and cross-document reconciliation over full shipment doc packs. 12/12 discrepancies caught, 10/10 citations verified against source text. | [Demo](https://anthonydenis01.github.io/freight-document-intelligence/demo.html) · [Code](https://github.com/anthonydenis01/freight-document-intelligence) |
 | **Import Desk Automation** | Invoice↔booking matching, overcharge detection, AR audit. | [Dashboard](https://anthonydenis01.github.io/import-desk-automation-agent/demo.html) · [Code](https://github.com/anthonydenis01/import-desk-automation-agent) |
 
