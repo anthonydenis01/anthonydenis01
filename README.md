@@ -1,25 +1,15 @@
 # Anthony Denis
 
-**I build AI agents that automate import logistics operations.**
+**I keep cargo moving and build AI agents.**
 
-I work the Import VIP desk at one of the world's largest container carriers, managing operations for its highest-value accounts. That's where you learn where freight operations bleed time: invoice matching, container exception hunting, carrier chasing. I build the agents that do that work — grounded in how ops actually run, not how software vendors imagine they run.
+By day I work ocean import operations in Miami for one of the largest global container carriers. After hours I build open source agents that solve problems from this world.
 
-## 🔴 Live demos
+I don't think we're really Homo sapiens. We're technosapiens: other species adapt to the world, we adapt the world to us. Building things is my part of that.
 
-| Project | What it does | Try it |
-|---|---|---|
-| **Middle Watch** | On-water exception detection: vessel swaps, added transshipments, transit drift, dwell. Agentic tool-calling + MCP, field-level evidence on every line. 0% false positives against 12,460 planted near-misses (40k containers, seed 7). | [Demo](https://themiddlewatch.com) · [Code](https://github.com/anthonydenis01/middle-watch-agent) |
-| **Freight Document Intelligence** | Cited Q&A and cross-document reconciliation over full shipment doc packs. 12/12 discrepancies caught, 10/10 citations verified against source text. | [Demo](https://anthonydenis01.github.io/freight-document-intelligence/demo.html) · [Code](https://github.com/anthonydenis01/freight-document-intelligence) |
-| **Import Desk Automation** | Invoice↔booking matching, overcharge detection, AR audit. | [Dashboard](https://anthonydenis01.github.io/import-desk-automation-agent/demo.html) · [Code](https://github.com/anthonydenis01/import-desk-automation-agent) |
+**[Middle Watch](https://github.com/anthonydenis01/middle-watch-agent)**: an AI agent for an import desk's shared inbox. It reads every email, looks up the facts in code, drafts the reply, and never sends it. On 50 unseen test emails, Claude Haiku got 80% fully right against 68% for hand written rules, at an estimated $0.0003 an email. [Try the demo](https://themiddlewatch.com)
 
-All demos run on synthetic data. Deterministic pipelines with a Claude reasoning layer on top — the math never depends on the LLM.
+How I build: AI understands, code calculates, a person decides.
 
-## How I build
+Python · Claude API · AWS · evals · SQL · Power BI
 
-**Python · Claude API (tool use) · MCP · RAG · Pandas · GitHub Pages** — agents designed for adoption: they output what ops teams already use, flag rather than auto-act, and measure hours saved, not model metrics.
-
-## Background
-
-🚢 Import VIP desk @ one of the world's largest container carriers · 📍 Miami · 🇫🇷 French
-
-📫 [LinkedIn](https://www.linkedin.com/in/anthonydenis1/)
+MS Business Analytics, Global Supply Chain Analytics (University of New Haven) · BA Marketing (Manhattan University) · AWS Certified AI Practitioner · former NCAA soccer captain
