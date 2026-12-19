@@ -2,7 +2,7 @@
 
 **I keep cargo moving and build AI agents.**
 
-By day I work ocean import operations in Miami @MSC, the largest container shipping line in the world.
+By day I work ocean import operations in Miami at MSC, the largest container shipping line in the world.
 
 After hours I build open source agents that solve problems from this world.
 
